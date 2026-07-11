@@ -1,0 +1,20 @@
+[project]
+name = "fuel-ticket-verifier"
+version = "1.0.0"
+description = "Cross-checks a fuel expense report against the vendor tickets attached to the same PDF."
+requires-python = ">=3.8"
+dependencies = [
+    "pdfplumber>=0.10",
+    "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+gui-drag-drop = ["tkinterdnd2>=0.3"]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"

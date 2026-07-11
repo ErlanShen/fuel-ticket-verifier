@@ -1,0 +1,28 @@
+# Source documents and generated reports contain confidential data.
+# Only code is meant to live in version control.
+*.pdf
+*.xlsx
+*.xls
+
+# Local, machine-specific Claude Code settings (may reference real file paths).
+.claude/
+
+# Vendor name and other locally-configured secrets (see .env.example).
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
