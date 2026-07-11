@@ -102,6 +102,26 @@ al repositorio.
 
 ---
 
+## Probar con datos de ejemplo
+
+`samples/sample_report.pdf` es un informe ficticio (nombres, placas y
+tickets al azar) contra el cual puedes correr la herramienta de inmediato,
+sin necesitar ningún documento real:
+
+```bash
+python verify_fuel_tickets.py samples/sample_report.pdf
+```
+
+Se generó con `tools/generate_sample_pdf.py` (requiere
+`pip install reportlab`), que también permite regenerarlo con otra semilla
+aleatoria o cantidad de filas:
+
+```bash
+python tools/generate_sample_pdf.py --rows 20
+```
+
+---
+
 ## Uso
 
 ### Interfaz gráfica (recomendado para usuarios no técnicos)

@@ -11,6 +11,8 @@ dependencies = [
 [project.optional-dependencies]
 gui-drag-drop = ["tkinterdnd2>=0.3"]
 dev = ["pytest>=7.0"]
+# Only needed to run tools/generate_sample_pdf.py.
+tools = ["reportlab>=4.0"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

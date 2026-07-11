@@ -75,7 +75,7 @@ class TestParseVendorTicket:
         assert parse_vendor_ticket(text) is None
 
     def test_alphanumeric_plates(self, vendor_ticket_text):
-        for plate in ["EA068D", "XEA1836", "PEA3178", "YEA1233"]:
+        for plate in ["EA068D", "XEA1836", "PEA3178", "YEA1233", "ECU-1234"]:
             text = vendor_ticket_text.replace("Placa: ABC1234", f"Placa: {plate}")
             result = parse_vendor_ticket(text)
             assert result is not None, f"failed for plate {plate}"

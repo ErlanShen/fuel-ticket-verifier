@@ -162,7 +162,7 @@ def parse_vendor_ticket(text):
 
     dispatch = re.search(rf"{config.DISPATCH_NOTE_LABEL}:\s*([\d\-]+)", text)
     date     = re.search(r"Fecha:\s*(\d{2}/\d{2}/\d{4})", text)
-    plate    = re.search(r"Placa:\s*([A-Z0-9]+)", text)
+    plate    = re.search(r"Placa:\s*([A-Z0-9\-]+)", text)
     mileage  = re.search(r"Kilometraje:\s*([\d.,]+)", text)
 
     if not (dispatch and date and plate and mileage):

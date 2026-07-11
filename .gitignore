@@ -4,6 +4,9 @@
 *.xlsx
 *.xls
 
+# Exception: the fictitious sample used for testing/demos (tools/generate_sample_pdf.py).
+!samples/sample_report.pdf
+
 # Local, machine-specific Claude Code settings (may reference real file paths).
 .claude/
 

@@ -99,6 +99,26 @@ cp .env.example .env
 
 ---
 
+## Try it with sample data
+
+`samples/sample_report.pdf` is a fictitious report (random names, plates
+and tickets) you can run the tool against right away — no real document
+needed:
+
+```bash
+python verify_fuel_tickets.py samples/sample_report.pdf
+```
+
+It was built with `tools/generate_sample_pdf.py` (requires
+`pip install reportlab`), which also regenerates it with a different
+random seed or row count:
+
+```bash
+python tools/generate_sample_pdf.py --rows 20
+```
+
+---
+
 ## Usage
 
 ### GUI (recommended for non-technical users)
